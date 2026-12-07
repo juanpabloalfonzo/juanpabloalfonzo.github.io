@@ -30,6 +30,36 @@
 		<!-- GoatCounter Analytics -->
         <script data-goatcounter="https://juanpabloalfonzo.goatcounter.com/count"
                 async src="//gc.zgo.at/count.js"></script>
+		<style>
+			details.essay-archive {
+				border: 1px solid rgba(255, 255, 255, 0.2);
+				border-radius: 4px;
+				padding: 0.75rem 1rem;
+				background: rgba(255, 255, 255, 0.03);
+			}
+			details.essay-archive summary {
+				cursor: pointer;
+				font-weight: 600;
+				letter-spacing: 0.1em;
+				text-transform: uppercase;
+				font-size: 0.85rem;
+				outline: none;
+			}
+			details.essay-archive ul {
+				margin: 0.85rem 0 0.25rem 1.15rem;
+				padding: 0;
+				list-style-type: disc;
+			}
+			details.essay-archive li {
+				margin-bottom: 0.45rem;
+				font-size: 0.92rem;
+			}
+			.essay-year {
+				opacity: 0.6;
+				font-size: 0.85rem;
+				margin-left: 0.35rem;
+			}
+		</style>
 	</head>
 	<!-- The body is the location where your site's content will go -->
 	<body class="is-preload">
@@ -83,6 +113,9 @@
 								</li>
 								<li>
 									<a href="#awards">Awards</a>
+								</li>
+								<li>
+									<a href="#side-projects">Side Projects</a>
 								</li>
 								<li>
 									<a href="#contact">Contact</a>
@@ -193,6 +226,40 @@
 							</ul>
 						</article>
 
+						<!-- Here is the "Side Projects" card. -->
+						<article id="side-projects">
+							<h2 class="major">Side Projects</h2>
+
+							<h3>Baseball Analytics</h3>
+							<p>
+								Outside of astrophysics, I build quantitative baseball models using Statcast tracking data, <code>pybaseball</code>, and Bayesian inference (<code>PyMC</code>).
+							</p>
+							<ul style="list-style-type:disc">
+								<li>
+									<b><a href="https://github.com/juanpabloalfonzo/pitch-tunneling-statcast" target="_blank">Pitch Tunneling &amp; Statcast Modeling</a></b> — Quantitative pitch-tunneling and trajectory analysis built with Statcast data and Bayesian modeling in Python.
+								</li>
+							</ul>
+
+							<hr />
+
+							<h3>Writing &amp; Philosophy Archive</h3>
+							<p>
+								A small archive of older philosophy essays originally written for <i>The Examined Life</i> (2018&ndash;2020).
+							</p>
+							<details class="essay-archive">
+								<summary>Browse Essays (7)</summary>
+								<ul>
+										<li><a href="essays/racially-focused-neoliberalism.html">The Disadvantageous Nature of Racially Focused Neoliberalism</a> <span class="essay-year">(2020)</span></li>
+										<li><a href="essays/plato-cratylus.html">An Exposition of Plato&#x27;s Theory of Language in the Cratylus</a> <span class="essay-year">(2020)</span></li>
+										<li><a href="essays/nietzschean-metaethics.html">An Analysis of Nietzschean Metaethics</a> <span class="essay-year">(2020)</span></li>
+										<li><a href="essays/aliens-god-and-the-human-ego.html">Aliens, God, and the Human Ego</a> <span class="essay-year">(2018)</span></li>
+										<li><a href="essays/mind-brain-identity-theory.html">A Defense of the Mind-Brain Identity Theory</a> <span class="essay-year">(2018)</span></li>
+										<li><a href="essays/problem-of-self-identity.html">The Problem of Self Identity</a> <span class="essay-year">(2018)</span></li>
+										<li><a href="essays/capitalism-and-morality.html">Capitalism and Morality</a> <span class="essay-year">(2018)</span></li>
+								</ul>
+							</details>
+						</article>
+
 						<!-- Here is a the "Contact" card. -->
 						<article id="contact">
 							<h2 class="major">Contact</h2>
@@ -206,9 +273,7 @@
 								<b>Location:</b> Sendai (仙台市), Japan
 							</p>
 							
-							<p>
-								<a href="https://examinedlife243104521.wordpress.com/"><b> Personal Blog </b></a>
-							</p>
+
 							
 							<!-- 	Here are the fancy icons that link to your social media.
 								These icons are rendered using Font Awesome fonts, and you can find more icons
